@@ -4,8 +4,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="CSharpier.MsBuild" Version="1.2.6" />
-    <PackageVersion Include="PolyShim" Version="2.15.0" />
+    <PackageVersion Include="CSharpier.MsBuild" Version="1.4.2" />
+    <PackageVersion Include="PolyShim" Version="2.17.0" />
     <PackageVersion Include="Snek" Version="2.0.1" />
   </ItemGroup>
 </Project>
